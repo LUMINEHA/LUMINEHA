@@ -102,6 +102,6 @@ that it really does what it should: measuring on real data, testing alarm thresh
 
 - 🏆 **Miathon'03 (2026) — 1st place** among almost 100 teams: breath-analysis diagnosis, 75 % accuracy
 - 🎓 **President of the GSEIR Club** (2025 – 2026) — organised 6 training sessions and events
-- 🗣️ Arabic (C2) · English (C1) · French · German (A2)
+- 🗣️ Arabic (C2) · English (C1) · French (B2) · German (A2)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:292800,45:8B263E,100:D17484&height=110&section=footer" width="100%" alt=""/>
