@@ -34,7 +34,7 @@ that it really does what it should: measuring on real data, testing alarm thresh
 
 <table align="center">
   <tr><td>🧪 <b>Test & validation</b></td><td>Functional testing on real measurements · alarm-threshold verification · debugging · sensor calibration</td></tr>
-  <tr><td>🔌 <b>Embedded</b></td><td>ESP32 / ESP8266 · Arduino · Raspberry Pi · FreeRTOS · microcontroller architecture</td></tr>
+  <tr><td>🔌 <b>Embedded</b></td><td>ESP32 / ESP8266 · Arduino · Raspberry Pi · TI LaunchPad F28069 · FreeRTOS · microcontroller architecture</td></tr>
   <tr><td>📡 <b>Communication</b></td><td>UART · I²C · SPI · MQTT · CAN (basics)</td></tr>
   <tr><td>🤖 <b>Robotics & vision</b></td><td>ROS 1/2 · MoveIt · RViz · OpenCV · dlib · forward/inverse kinematics</td></tr>
   <tr><td>🧰 <b>Tools</b></td><td>MATLAB/Simulink · Proteus · Wokwi · Linux/Ubuntu · Git (basics)</td></tr>
@@ -92,6 +92,14 @@ that it really does what it should: measuring on real data, testing alarm thresh
       <b>🏗️ PLC control of a robotic arm and a lift</b><br/><br/>
       Sequential control logic and transition modelling.<br/><br/>
       <sub>Siemens TIA Portal · Ladder · GRAFCET</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <b>⚡ PWM control of DC/DC converters</b> <sub>— academic lab</sub><br/><br/>
+      Modelling and PWM control of a series chopper and a four-quadrant chopper, with PWM generated
+      on a TI LaunchPad F28069 (20 V supply, 40 kHz switching).<br/><br/>
+      <sub>MATLAB/Simulink · TI C2000 F28069 · PWM · Power electronics</sub>
     </td>
   </tr>
 </table>
